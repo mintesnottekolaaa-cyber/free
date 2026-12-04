@@ -464,7 +464,6 @@ function resetCamera() {
   camera.position.set(0, 2.2, 5.8);
   controls.target.set(0, 1.45, 0);
 }
-
 function playSong(file, label) {
   const audioPlayer = document.getElementById("audioPlayer");
   const nowPlaying = document.getElementById("nowPlaying");
@@ -474,13 +473,13 @@ function playSong(file, label) {
     return;
   }
 
-  audioPlayer.src = file;
-
   if (nowPlaying) {
     nowPlaying.textContent = "🎶 አሁን እየተጫወተ ያለው: " + label;
   }
 
-  audioPlayer.load();
+  audioPlayer.pause();
+  audioPlayer.src = file;
+  audioPlayer.preload = "auto";
 
   audioPlayer.play().catch(error => {
     console.error("Music playback error:", error);
