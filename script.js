@@ -590,11 +590,11 @@ window.addEventListener('resize', () => {
 });
 
 const songsData = [
-  { title: '🎵 Song 1', file: 'Song1.mp3' },
-  { title: '🎵 Song 2', file: 'Song2.mp3' },
-  { title: '🎵 Song 3', file: 'Song3.mp3' },
-  { title: '🎵 Song 4', file: 'Song4.mp3' },
-  { title: '🎵 Song 5', file: 'Song5.mp3' }
+  { title: '🎵 song 1', file: 'song1.mp3' },
+  { title: '🎵 song 2', file: 'song2.mp3' },
+  { title: '🎵 song 3', file: 'song3.mp3' },
+  { title: '🎵 song 4', file: 'song4.mp3' },
+  { title: '🎵 song 5', file: 'song5.mp3' }
 ];
 
 const trackListEl = document.getElementById('track-list');
@@ -784,7 +784,7 @@ if (startBtn && startOverlay) {
       document.getElementById('audioPlayer');
 
     if (audioEl) {
-      audioEl.src = 'Song2.mp3';
+      audioEl.src = 'song2.mp3';
       audioEl.loop = true;
       audioEl.volume = 0.6;
       audioEl.load();
