@@ -59,7 +59,10 @@ const photoFiles = [
   'photo4.jpg',
   'photo5.jpg',
   'photo6.jpg',
-  'photo8.jpg'
+  'photo9.jpg',
+  'photo10.jpg',
+  'photo11.jpg',
+  'photo12.jpg'
 ];
 
 const textureLoader = new THREE.TextureLoader();
@@ -247,7 +250,10 @@ function createBoard(title, subtitle, accentColor, x, z, rotY, panelType) {
      'photo4.jpg',
      'photo5.jpg',
      'photo6.jpg',
-     'photo8.jpg'
+     'photo9.jpg',
+     'photo10.jpg',
+     'photo11.jpg',
+     'photo12.jpg'
      ];
     const cols = 4;
     const padX = 45, padY = 115, gap = 22;
@@ -300,7 +306,7 @@ function createBoard(title, subtitle, accentColor, x, z, rotY, panelType) {
     ctx.fillText(subtitle, canvas.width / 2, 230);
     ctx.fillStyle = '#ffd6e0';
     ctx.font = '30px sans-serif';
-    ctx.fillText('GWADEGNA MALET EHET NAT ❤️', canvas.width / 2, 320);
+    ctx.fillText('GWADEGNAYE ENKWAN TEWELEDKLHN ❤️', canvas.width / 2, 320);
   }
 
   texture.needsUpdate = true;
@@ -320,8 +326,8 @@ function createBoard(title, subtitle, accentColor, x, z, rotY, panelType) {
 }
 
 createBoard('🎵 Our Songs', '5 MEZMUR', '#4cc9f0', -2.35, 0.6, 1.1, 'songs');
-createBoard('📸 Our Memories', '6 ውብ ትዝታዎች', '#ffd166', 2.35, 0.6, -1.1, 'memories');
-createBoard('💌 For werk', 'ልዩ YE GWADEGNA መልዕክት', '#ff4d88', 0, -2.35, 0, 'message');
+createBoard('📸 Our Memories', '10 ውብ ትዝታዎች', '#ffd166', 2.35, 0.6, -1.1, 'memories');
+createBoard('💌 For werk', 'ልዩ YE BIRTHDAY GIFT', '#ff4d88', 0, -2.35, 0, 'message');
 
 // Floating Hearts
 const hearts = [];
@@ -654,7 +660,10 @@ const galleryImages = [
   'photo4.jpg',
   'photo5.jpg',
   'photo6.jpg',
-  'photo8.jpg'
+  'photo9.jpg',
+  'photo10.jpg',
+  'photo11.jpg',
+  'photo12.jpg'
 ];
 
 const galleryBox = document.getElementById('photo-gallery');
